@@ -17,7 +17,7 @@ GET http://api.chbtc.com/data/v1/ticker?currency=eth_cny
 #### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 
 #### 响应数据
 参数名称 | 类型 | 描述
@@ -53,9 +53,9 @@ GET http://api.chbtc.com/data/v1/depth?currency=eth_cny&size=3&merge=0.1
 #### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
-currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 size | int | 档位1-50，如果有合并深度，只能返回5档深度
-merge | float | btc_cny : 可选1,0.1 <br/> ltc_cny : 可选0.5,0.3,0.1 <br/> eth_cny : 可选0.5,0.3,0.1 <br/> etc_cny : 可选0.3,0.1 <br/> bts_cny : 可选1,0.1,0.01 <br/> eos_cny : 可选1,0.1,0.01 <br/> bcc_cny : 可选1,0.1
+merge | float | btc_cny : 可选1,0.1 <br/> ltc_cny : 可选0.5,0.3,0.1 <br/> eth_cny : 可选0.5,0.3,0.1 <br/> etc_cny : 可选0.3,0.1 <br/> bts_cny : 可选1,0.1,0.01 <br/> eos_cny : 可选1,0.1,0.01 <br/> bcc_cny : 可选1,0.1,0.01 <br/> qtum_cny:可选1,0.1,0.01
 
 
 #### 响应数据
@@ -84,7 +84,7 @@ GET http://api.chbtc.com/data/v1/trades?currency=eth_cny
 ##### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 since | long |从指定交易ID后50条数据
 
 #### 响应数据
@@ -120,7 +120,7 @@ GET http://api.chbtc.com/data/v1/kline?currency=btc_cny
 #### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 
 #### 响应数据
 参数名称 | 类型 | 描述
