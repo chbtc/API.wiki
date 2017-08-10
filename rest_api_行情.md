@@ -1,7 +1,3 @@
-# API Reference
-请务必设置user agent为 'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36'
-## 行情API
-获取CHBTC最新市场行情数据
 ### 获取ticker数据
 ```java
 //# Request
@@ -18,12 +14,12 @@ GET http://api.chbtc.com/data/v1/ticker?currency=eth_cny
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 high | float | 最高价
@@ -54,7 +50,7 @@ GET http://api.chbtc.com/data/v1/depth?currency=eth_cny&size=3&merge=0.1
     "timestamp" : 时间戳
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -62,7 +58,7 @@ size | int | 档位1-50，如果有合并深度，只能返回5档深度
 merge | float | btc_cny : 可选1,0.1 <br/> ltc_cny : 可选0.5,0.3,0.1 <br/> eth_cny : 可选0.5,0.3,0.1 <br/> etc_cny : 可选0.3,0.1 <br/> bts_cny : 可选1,0.1,0.01 <br/> eos_cny : 可选1,0.1,0.01 <br/> bcc_cny : 可选1,0.1
 
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 asks | float | 卖方深度
@@ -85,13 +81,13 @@ GET http://api.chbtc.com/data/v1/trades?currency=eth_cny
     }...
 ]
 ```
-### 请求参数
+##### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
 since | long |从指定交易ID后50条数据
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 date | long | 交易时间(时间戳)
@@ -121,15 +117,16 @@ GET http://api.chbtc.com/data/v1/kline?currency=btc_cny
     "symbol": "btc"
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 data | String | k线内容
 moneyType | String | 买入货币
 symbol | String | 卖出货币
 data : 内容说明 |  | [1417536000000, 时间戳<br/>2370.16, 开<br/>2380, 高<br/>2352,低<br/>2367.37, 收<br/>17259.83 交易量] 
+
