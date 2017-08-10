@@ -20,7 +20,7 @@ accesskey | String | accesskey
 price | float | 单价(btc_cny/ltc_cny/eth_cny/etc_cny/eos_cny保留小数后2位,bts_cny保留小数后4位)
 amount | float |交易数量(btc,ltc,eth,etc,eos保留小数后3位,bts保留小数后1位)
 tradeType | int | 交易类型1/0[buy/sell]
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
@@ -50,7 +50,7 @@ GET https://trade.chbtc.com/api/cancelOrder?method=cancelOrder
 method | String | 直接赋值cancelOrder
 accesskey | String | accesskey
 id | long | 委托挂单号
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
@@ -88,7 +88,7 @@ GET https://trade.chbtc.com/api/getOrder?method=getOrder
 method | String | 直接赋值getOrder
 accesskey | String | accesskey
 id | long | 委托挂单号
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
@@ -96,7 +96,7 @@ reqTime | long | 当前时间毫秒数
 #### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 id | long | 委托挂单号
 price | float | 单价
 status | int | 挂单状态(0：待成交,1：取消,2：交易完成,3：待成交未交易部份)
@@ -136,7 +136,7 @@ GET https://trade.chbtc.com/api/getOrders?method=getOrders
 method | String |直接赋值getOrders
 accesskey | String | accesskey
 tradeType | int | 交易类型1/0[buy/sell]
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 pageIndex | int | 当前页数
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
@@ -144,7 +144,7 @@ reqTime | long | 当前时间毫秒数
 #### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
-currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 id | long | 委托挂单号
 price | float | 单价
 status | int | 挂单状态(0：待成交,1：取消,2：交易完成,3：待成交未交易部份)
@@ -184,7 +184,7 @@ GET https://trade.chbtc.com/api/getOrdersNew?method=getOrdersNew
 method | String | 直接赋值getOrdersNew
 accesskey | String | accesskey
 tradeType | int | 交易类型1/0[buy/sell]
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 pageIndex | int | 当前页数
 pageSize | int | 每页数量
 sign | String | 请求加密签名串
@@ -193,7 +193,7 @@ reqTime | long | 当前时间毫秒数
 #### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
-currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 id | long | 委托挂单号
 price | float | 单价
 status | int | 挂单状态(0：待成交,1：取消,2：交易完成,3：待成交未交易部份)
@@ -232,7 +232,7 @@ GET https://trade.chbtc.com/api/getOrdersIgnoreTradeType?method=getOrdersIgnoreT
 ---|---|---
 method | String |直接赋值getOrdersIgnoreTradeType
 accesskey | String | accesskey
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 pageIndex | int | 当前页数
 pageSize | int | 每页数量
 sign | String | 请求加密签名串
@@ -241,7 +241,7 @@ reqTime | long | 当前时间毫秒数
 #### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
-currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 id | long | 委托挂单号
 price | float | 单价
 status | int | 挂单状态(0：待成交,1：取消,2：交易完成,3：待成交未交易部份)
@@ -280,7 +280,7 @@ GET https://trade.chbtc.com/api/getUnfinishedOrdersIgnoreTradeType?method=getUnf
 ---|---|---
 method | String | 直接赋值order
 accesskey | String | accesskey
-currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 pageIndex | int | 当前页数
 pageSize | int | 每页数量
 sign | String | 请求加密签名串
@@ -289,7 +289,7 @@ reqTime | long | 当前时间毫秒数
 #### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
-currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
+currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny/qtum_cny
 id | long | 委托挂单号
 price | float | 单价
 status | int | 挂单状态(0：待成交,1：取消,2：交易完成,3：待成交未交易部份)
@@ -560,7 +560,7 @@ GET https://trade.chbtc.com/api/getWithdrawRecord?method=getWithdrawRecord
 ---|---|---
 method | String | 直接赋值getWithdrawRecord
 accesskey | String | accesskey
-currency | String | 	btc/ltc/eth/etc/bts/eos/bcc
+currency | String | 	btc/ltc/eth/etc/bts/eos/qtum
 pageIndex | int | 当前页数
 pageSize | int | 每页数量
 sign | String | 请求加密签名串
@@ -618,7 +618,7 @@ GET https://trade.chbtc.com/api/getChargeRecord?method=getChargeRecord
 ---|---|---
 method | String | 直接赋值getChargeRecord
 accesskey | String | accesskey
-currency | String | btc/ltc/eth/etc/bts/eos/bcc
+currency | String | btc/ltc/eth/etc/bts/eos/qtum
 pageIndex | int | 当前页数
 pageSize | int | 每页数量
 sign | String | 请求加密签名串
