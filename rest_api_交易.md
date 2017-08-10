@@ -12,6 +12,7 @@ GET https://trade.chbtc.com/api/order?method=order
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值order
@@ -43,6 +44,7 @@ GET https://trade.chbtc.com/api/cancelOrder?method=cancelOrder
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值cancelOrder
@@ -80,6 +82,7 @@ GET https://trade.chbtc.com/api/getOrder?method=getOrder
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getOrder
@@ -127,6 +130,7 @@ GET https://trade.chbtc.com/api/getOrders?method=getOrders
 ]
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String |直接赋值getOrders
@@ -174,6 +178,7 @@ GET https://trade.chbtc.com/api/getOrdersNew?method=getOrdersNew
 ]
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getOrdersNew
@@ -222,6 +227,7 @@ GET https://trade.chbtc.com/api/getOrdersIgnoreTradeType?method=getOrdersIgnoreT
 ]
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String |直接赋值getOrdersIgnoreTradeType
@@ -269,6 +275,7 @@ GET https://trade.chbtc.com/api/getUnfinishedOrdersIgnoreTradeType?method=getUnf
 ]
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值order
@@ -428,6 +435,7 @@ GET https://trade.chbtc.com/api/getAccountInfo?method=getAccountInfo
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getAccountInfo
@@ -467,6 +475,7 @@ GET https://trade.chbtc.com/api/getUserAddress?method=getUserAddress
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getUserAddress
@@ -499,6 +508,7 @@ GET https://trade.chbtc.com/api/getWithdrawAddress?method=getWithdrawAddress
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getWithdrawAddress
@@ -545,6 +555,7 @@ GET https://trade.chbtc.com/api/getWithdrawRecord?method=getWithdrawRecord
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getWithdrawRecord
@@ -602,6 +613,7 @@ GET https://trade.chbtc.com/api/getChargeRecord?method=getChargeRecord
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getChargeRecord
@@ -663,6 +675,7 @@ GET https://trade.chbtc.com/api/getCnyWithdrawRecord?method=getCnyWithdrawRecord
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getCnyWithdrawRecord
@@ -718,6 +731,7 @@ GET https://trade.chbtc.com/api/getCnyChargeRecord?method=getCnyChargeRecord
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getChargeRecord
@@ -755,6 +769,7 @@ GET https://trade.chbtc.com/api/withdraw?accesskey=your_access_key
 }
 ```
 #### 请求参数
+##### 请求参数说明(加密签名请根据这个顺序签名,Sign和ReqTime不用加入待签名字符串)
 参数名称 | 类型 | 取值范围
 ---|---|---
 accesskey | String | accesskey
