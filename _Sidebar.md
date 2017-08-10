@@ -1,4 +1,4 @@
-## WebSocket行情API
+## rest 行情API
 
 * [rest api 简介](https://github.com/chbtc/API/wiki/rest-api-%E7%AE%80%E4%BB%8B)
 * [rest 行情](https://github.com/chbtc/API/wiki/rest_api_reference)
