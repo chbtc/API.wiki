@@ -11,7 +11,7 @@ GET https://trade.chbtc.com/api/order?method=order
     "id": "20131228361867"
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值order
@@ -23,7 +23,7 @@ currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
@@ -42,7 +42,7 @@ GET https://trade.chbtc.com/api/cancelOrder?method=cancelOrder
     "message": "操作成功。"
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值cancelOrder
@@ -52,7 +52,7 @@ currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
@@ -79,7 +79,7 @@ GET https://trade.chbtc.com/api/getOrder?method=getOrder
     "type": 0,
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getOrder
@@ -90,7 +90,7 @@ sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 currency | String | 	btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -126,7 +126,7 @@ GET https://trade.chbtc.com/api/getOrders?method=getOrders
     }...
 ]
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String |直接赋值getOrders
@@ -137,7 +137,7 @@ pageIndex | int | 当前页数
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -173,7 +173,7 @@ GET https://trade.chbtc.com/api/getOrdersNew?method=getOrdersNew
     }...
 ]
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getOrdersNew
@@ -185,7 +185,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -221,7 +221,7 @@ GET https://trade.chbtc.com/api/getOrdersIgnoreTradeType?method=getOrdersIgnoreT
     }...
 ]
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String |直接赋值getOrdersIgnoreTradeType
@@ -232,7 +232,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -268,7 +268,7 @@ GET https://trade.chbtc.com/api/getUnfinishedOrdersIgnoreTradeType?method=getUnf
     }...
 ]
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值order
@@ -279,7 +279,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 currency | String | btc_cny/ltc_cny/eth_cny/etc_cny/bts_cny/eos_cny/bcc_cny
@@ -427,7 +427,7 @@ GET https://trade.chbtc.com/api/getAccountInfo?method=getAccountInfo
     "limit": 20
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getAccountInfo
@@ -435,7 +435,7 @@ accesskey | String | accesskey
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 auth_google_enabled | boolean | 是否开通谷歌验证
@@ -466,7 +466,7 @@ GET https://trade.chbtc.com/api/getUserAddress?method=getUserAddress
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getUserAddress
@@ -475,7 +475,7 @@ currency | String | btc/ltc/eth/etc/bts/eos/qtum
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 key | String | 地址
@@ -498,7 +498,7 @@ GET https://trade.chbtc.com/api/getWithdrawAddress?method=getWithdrawAddress
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getWithdrawAddress
@@ -544,7 +544,7 @@ GET https://trade.chbtc.com/api/getWithdrawRecord?method=getWithdrawRecord
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getWithdrawRecord
@@ -555,7 +555,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
@@ -601,7 +601,7 @@ GET https://trade.chbtc.com/api/getChargeRecord?method=getChargeRecord
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getChargeRecord
@@ -612,7 +612,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
@@ -662,7 +662,7 @@ GET https://trade.chbtc.com/api/getCnyWithdrawRecord?method=getCnyWithdrawRecord
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getCnyWithdrawRecord
@@ -672,7 +672,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
@@ -717,7 +717,7 @@ GET https://trade.chbtc.com/api/getCnyChargeRecord?method=getCnyChargeRecord
     }
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 method | String | 直接赋值getChargeRecord
@@ -727,7 +727,7 @@ pageSize | int | 每页数量
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long |  返回代码
@@ -754,7 +754,7 @@ GET https://trade.chbtc.com/api/withdraw?accesskey=your_access_key
     "id": "提现记录id"
 }
 ```
-### 请求参数
+#### 请求参数
 参数名称 | 类型 | 取值范围
 ---|---|---
 accesskey | String | accesskey
@@ -768,7 +768,7 @@ safePwd | String | 资金安全密码
 sign | String | 请求加密签名串
 reqTime | long | 当前时间毫秒数
 
-### 响应数据
+#### 响应数据
 参数名称 | 类型 | 描述
 ---|---|---
 code | long | 返回代码
