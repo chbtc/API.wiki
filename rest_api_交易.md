@@ -760,7 +760,7 @@ GET https://trade.chbtc.com/api/withdraw?accesskey=your_access_key
 accesskey | String | accesskey
 amount | float | 提现金额
 currency | String | btc/ltc/eth/etc/bts/eos/qtum
-fees | float | 提现矿工费</br>比特币最低是0.0003</br>莱特币最低是0.001</br>以太币最低是0.01</br>ETC最低是0.01</br>BTS最低是3</br>EOS最低是1</br>QTUM最低是0.1
+fees | float | 提现矿工费<br/>比特币最低是0.0003<br/>莱特币最低是0.001<br/>以太币最低是0.01<br/>ETC最低是0.01<br/>BTS最低是3<br/>EOS最低是1<br/>QTUM最低是0.1
 itransfer | int | 是否同意bitbank系内部转账(0不同意，1同意，默认不同意)
 method | String | 直接赋值withdraw
 receiveAddr | String | 接收地址（必须是认证了的地址，bts的话，以"账户_备注"这样的格式）
