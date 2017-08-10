@@ -1,7 +1,13 @@
 ## Rest API
-CHBTC为用户提供了一个简单的而又强大的API，旨在帮助用户快速高效的将CHBTC交易功能整合到自己应用当中。如果在使用过程中有任何问题，请联系我们技术讨论QQ群：247789217 ，我们将为您做出最权威的解答。
 
-### 访问限制
- - 单个IP限制每分钟1000次访问，超过1000次将被锁定1小时，一小时后自动解锁。
- - 单个用户限制每秒钟10次访问，一秒钟内10次以上的请求，将会视作无效。
- - K线接口每秒只能请求一次数据。
+* [rest 简介](https://github.com/chbtc/API/wiki/rest-api-%E7%AE%80%E4%BB%8B)
+* [rest 返回码说明](https://github.com/chbtc/API/wiki/rest_api_reference-%E8%BF%94%E5%9B%9E%E7%A0%81%E8%AF%B4%E6%98%8E)
+* [rest 行情API](https://github.com/chbtc/API/wiki/rest_api_%E8%A1%8C%E6%83%85)
+* [rest 交易API](https://github.com/chbtc/API/wiki/rest_api_%E4%BA%A4%E6%98%93)
+
+## WebSocket API
+
+* [webSocket 简介](https://github.com/chbtc/API/wiki/websocket_api_%E7%AE%80%E4%BB%8B)
+* [webSocket 返回码说明](https://github.com/chbtc/API/wiki/websocket_api_%E8%BF%94%E5%9B%9E%E7%A0%81)
+* [webSocket 行情API](https://github.com/chbtc/API/wiki/websocket_api_%E8%A1%8C%E6%83%85)
+* [webSocket 交易API](https://github.com/chbtc/API/wiki/websocket_api_%E4%BA%A4%E6%98%93)
